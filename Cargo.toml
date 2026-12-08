@@ -1,0 +1,19 @@
+[package]
+name = "ytui"
+version = "0.1.0"
+edition = "2021"
+description = "ytfzf-style YouTube TUI with thumbnails, live yt-dlp logs and per-video format picker"
+
+[dependencies]
+ratatui = "0.29"
+crossterm = "0.28"
+ratatui-image = "4"
+image = "0.25"
+reqwest = { version = "0.12", features = ["blocking"] }
+serde_json = "1"
+anyhow = "1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
